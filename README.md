@@ -9,6 +9,11 @@ mise plugin install cargo-prebuilt https://github.com/sevenc-nanashi/mise-cargo-
 mise use cargo-prebuilt:cargo-edit
 ```
 
+```toml
+[plugins]
+cargo-prebuilt = "https://github.com/sevenc-nanashi/mise-cargo-prebuilt"
+```
+
 ## License
 
 MIT
